@@ -1,0 +1,6 @@
+{
+  "name": "B0-plain-16k-f16",
+  "bin": "prism-b12232",
+  "args": ["-ngl", "99", "-fa", "on", "-c", "16384", "-b", "512", "-ub", "512"],
+  "note": "Baseline plain PTQ1_0, 16K ctx, f16 KV, MTP off"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "B3-mtp-8k-q8",
+  "bin": "prism-b12232",
+  "args": ["-ngl", "99", "-fa", "on", "-c", "8192", "-ctk", "q8_0", "-ctv", "q8_0", "-b", "256", "-ub", "256", "--spec-type", "draft-mtp", "--spec-draft-n-min", "0", "--spec-draft-n-max", "3", "--spec-draft-p-min", "0.1"],
+  "note": "MTP draft (3, 0.1), 8K ctx, q8_0 KV, ub256 — sized to stay 100% inside 8GB VRAM with desktop open"
+}

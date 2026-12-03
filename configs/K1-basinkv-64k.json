@@ -1,0 +1,6 @@
+{
+  "name": "K1-basinkv-64k",
+  "bin": "bin-basinkv",
+  "args": ["-ngl", "99", "-fa", "on", "-c", "65536", "-b", "512", "-ub", "512", "--oasiskv", "--oasiskv-resident", "2048", "--oasiskv-cap", "8", "--oasiskv-index", "quest", "--oasiskv-alpha", "0.25", "--oasiskv-kv-quant", "int8"],
+  "note": "BasinKV Quest INT8, 64K ctx, W=2048 hot slab (~128 MiB GPU KV)"
+}

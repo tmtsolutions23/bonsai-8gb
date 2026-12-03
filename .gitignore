@@ -1,0 +1,13 @@
+.secrets/
+models/
+llama.cpp/
+basinkv/
+toolchain/
+logs/
+results/
+.venv/
+__pycache__/
+*.gguf
+*.exe
+*.dll
+*.zip

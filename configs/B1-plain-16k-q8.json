@@ -1,0 +1,6 @@
+{
+  "name": "B1-plain-16k-q8",
+  "bin": "prism-b12232",
+  "args": ["-ngl", "99", "-fa", "on", "-c", "16384", "-ctk", "q8_0", "-ctv", "q8_0", "-b", "512", "-ub", "512"],
+  "note": "Plain PTQ1_0, 16K ctx, q8_0 KV, MTP off"
+}

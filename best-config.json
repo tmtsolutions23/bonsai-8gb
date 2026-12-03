@@ -1,0 +1,6 @@
+{
+  "name": "K2-basinkv-128k-sphere",
+  "bin": "bin-basinkv",
+  "args": ["-ngl", "99", "-fa", "on", "-c", "131072", "-b", "512", "-ub", "512", "--oasiskv", "--oasiskv-resident", "2048", "--oasiskv-cap", "8", "--oasiskv-index", "sphere", "--oasiskv-beta", "0.10", "--oasiskv-kv-quant", "wht_int4"],
+  "note": "BasinKV SphereIndex INT4 + WHT-INT4 host KV, 128K ctx"
+}
